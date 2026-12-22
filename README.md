@@ -1,6 +1,6 @@
 # READ!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-If you're looking for KirbyWiiRecomp, the new (better) one based off WiiCompiled is available (here)[https://github.com/ExpansionPak/Dreambound] don't use KirbyWiiRecomp it's so terrible and ugly
+If you're looking for KirbyWiiRecomp, the new (better) one based off WiiCompiled is available [here](https://github.com/ExpansionPak/Dreambound) don't use KirbyWiiRecomp it's so terrible and ugly
 at the time of writing, it is not. but it will be soon 
 
 
