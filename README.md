@@ -2,7 +2,7 @@
 
 If you're looking for KirbyWiiRecomp, the new (better) one based off WiiCompiled is available [here](https://github.com/ExpansionPak/Dreambound) don't use KirbyWiiRecomp it's so terrible and ugly
 
-at the time of writing, it is not (released). but it will be soon 
+it's out now, get it from the [releases](https://github.com/ExpansionPak/Dreambound/releases/latest)
 
 
 the project is archived because I simply couldn't really keep up with it. kinda also just dreaded working on it ever. Fork it, use it, don't use it, i don't care just be sure to credit us by ExpansionPak if you do!
